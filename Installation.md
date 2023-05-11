@@ -44,3 +44,9 @@ ninja
 cd ..
 ./raytracer
 ```
+
+# Installation script
+A script is available for easy installation. You just need to run it with sudo to install all the dependencies.
+```shell
+sudo bash install_dependencies.sh
+```
