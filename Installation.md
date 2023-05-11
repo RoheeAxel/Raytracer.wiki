@@ -7,13 +7,13 @@ If you want to use graphical part, you also need SFML & zenity
 ### Debian/Ubuntu
 ```shell
 sudo apt update
-sudo apt install g++ make cmake libconfig-dev sfml zenity
+sudo apt install g++ make cmake libconfig-dev libsfml-dev zenity
 ```
 
 ### Fedora
 ```shell
 sudo dnf update
-sudo dnf install g++ make cmake libconfig sfml zenity
+sudo dnf install g++ make cmake libconfig SFML zenity
 ```
 
 ## stb_image
