@@ -13,7 +13,7 @@ sudo apt install g++ make cmake libconfig-dev libsfml-dev zenity
 ### Fedora
 ```shell
 sudo dnf update
-sudo dnf install g++ make cmake libconfig SFML zenity
+sudo dnf install g++ make cmake libconfig-devel SFML zenity
 ```
 
 ## stb_image
