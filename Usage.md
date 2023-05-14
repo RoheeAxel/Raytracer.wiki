@@ -1,5 +1,11 @@
 How to use this beautiful raytracer
 
+# Command line
+To use raytracer, enter this command
+```shell
+./raytracer <config_file>
+```
+
 # Config file
 To use raytracer you need to use a config file.
 
@@ -64,4 +70,5 @@ You can see 4 main categories:
 
 - **scenes**: This section is not mandatory. It allows other configuration files to be included in the current one. The camera and settings are not affected by this import.
 
-- **primitives**: 
+- **primitives**: List of all primitives.  Each primitive has its own parameters. See the primitives wiki pages for more information.
+- **lights**: List of all lights. Each light has its own parameters. See the lights wiki pages for more information.
