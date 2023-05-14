@@ -14,7 +14,7 @@ To launch the raytracer in hand, you must first launch your workers. To launch a
 ```
 It's network so you have to provide a **port**.
 
-Keep port in mind to file a config file on raytracer main computer.
+Keep port in mind to fill a config file on raytracer main computer.
 
 **cluster.cfg**
 ```
