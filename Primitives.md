@@ -167,3 +167,26 @@ cylinder = (
 - **radius**: Cylinder base radius
 - **height**: Cylinder  height
 - **material**: Define of sphere material, see materials page for more informations
+
+
+# OBJ
+Raytracer can also load OBJ, material cannot be load in this version but it still needs to be clarified
+```
+obj = (
+        {
+            path = "obj/facet_mask.obj";
+            position = {x = 0.0; y = -1.0; z = -2.0};
+            rotation = {x = 0.0; y = 40.0; z = 0.0};
+            scale = {x = 0.3; y = 0.3; z = 0.3};
+            material = {
+                type = "lambertian";
+                color = {r = 255; g = 255; b = 255};
+            };
+        }
+)
+```
+- **path**: Path to .obj to load
+- **position**: OBJ position
+- **rotation**: OBJ rotation
+- **scale**: OBJ scale
+- **material**: Soon
